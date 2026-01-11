@@ -1,30 +1,35 @@
-# Memory card game
+# AVANCE Arena
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+Focus. Train. Excel. A focus training hub for peak performance built with Next.js.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/sreesanth-m-ss-projects/v0-memory-card-game)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/olRy8NYkTJZ)
+## Getting started
 
-## Overview
+Install dependencies:
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+```bash path=null start=null
+pnpm install
+```
 
-## Deployment
+Run the development server:
 
-Your project is live at:
+```bash path=null start=null
+pnpm dev
+```
 
-**[https://vercel.com/sreesanth-m-ss-projects/v0-memory-card-game](https://vercel.com/sreesanth-m-ss-projects/v0-memory-card-game)**
+Build for production:
 
-## Build your app
+```bash path=null start=null
+pnpm build
+```
 
-Continue building your app on:
+Start the production server:
 
-**[https://v0.app/chat/olRy8NYkTJZ](https://v0.app/chat/olRy8NYkTJZ)**
+```bash path=null start=null
+pnpm start
+```
 
-## How It Works
+Run linting:
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+```bash path=null start=null
+pnpm lint
+```
