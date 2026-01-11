@@ -35,7 +35,6 @@ export function HeroSection({ onEnter }: HeroSectionProps) {
         </div>
       </motion.div>
 
-      {/* Animated Title */}
       <motion.h1
         initial={{ y: 30, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
@@ -52,18 +51,17 @@ export function HeroSection({ onEnter }: HeroSectionProps) {
           transition={{ delay: 0.6 }}
           className="text-3xl md:text-5xl text-slate-700"
         >
-          Game Arena
+          Arena
         </motion.span>
       </motion.h1>
 
-      {/* Subtitle */}
       <motion.p
         initial={{ y: 20, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.8 }}
         className="text-xl md:text-2xl text-slate-500 mb-12 tracking-widest font-medium"
       >
-        Play. Focus. Compete.
+        Focus. Train. Excel.
       </motion.p>
 
       {/* CTA Button */}
