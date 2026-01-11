@@ -8,8 +8,8 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Logo Recall Challenge",
-  description: "Test your memory by matching team logos - A fun memory card game",
+  title: "AVANCE Game Arena",
+  description: "Play. Focus. Compete. - A gaming hub for training and fun",
   generator: "v0.app",
   icons: {
     icon: [
