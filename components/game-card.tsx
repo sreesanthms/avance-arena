@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/button"
 import { type LucideIcon, Play } from "lucide-react"
 import Link from "next/link"
 import { MemoryPreview } from "@/components/previews/memory-preview"
-import { BouncePreview } from "@/components/previews/bounce-preview"
 import { ReflexPreview } from "@/components/previews/reflex-preview"
 import { FocusPreview } from "@/components/previews/focus-preview"
 
@@ -14,7 +13,7 @@ interface GameCardProps {
   description: string
   icon: LucideIcon
   href: string
-  previewType: "memory" | "bounce" | "reflex" | "focus"
+  previewType: "memory" | "reflex" | "focus"
   gradient: string
   delay: number
 }
@@ -39,8 +38,6 @@ export function GameCard({ title, description, icon: Icon, href, previewType, gr
           <div className="relative h-48 md:h-56 bg-gradient-to-br from-slate-50 to-slate-100 overflow-hidden">
             {previewType === "memory" ? (
               <MemoryPreview />
-            ) : previewType === "bounce" ? (
-              <BouncePreview />
             ) : previewType === "reflex" ? (
               <ReflexPreview />
             ) : (
